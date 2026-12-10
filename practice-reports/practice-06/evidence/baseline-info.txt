@@ -1,0 +1,4 @@
+baseline_commit=13cbf77df2396303013a41646bcfa77b4271ae56
+branch=course-main
+pi_version=0.86.1
+captured_at=2026-12-10 10:15:02 +0800

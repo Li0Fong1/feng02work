@@ -1,7 +1,17 @@
-# 实践课 1–5 交付汇总与自检
+# 实践课 1–8 交付汇总与自检
 
 姓名：瞿凯峰　学号：202430194023　姓名拼音：QuKaifeng
-整理日期：2026-11-26
+整理日期：2026-11-26；补充 2026-12-10（实践 06/08 个人准备稿）
+
+## 零、实践 06/07/08 状态（2026-12-10 补记）
+
+| 实践 | 状态 | 说明 |
+|---|---|---|
+| 06 需求设计 | 个人准备稿已完成 | `practice-06/practice-06.md` + `evidence/` 三条真实基线证据。**小组需求 Issue 须由组长 Tao-2333 建立**，本仓库只备材料，未代组长提交 |
+| 07 协作开发 | 待小组分工后做 | 组织 Projects 为空、小组仓库 Issues 为 0，需组长建看板与任务 Issue；本人负责的功能方向未定，暂不动手 |
+| 08 集成验收 | 材料模板已完成 | `practice-08/practice-08.md`，基线版本与三条用例的原版证据已填，小组版结果和组长提交字段留「待填」 |
+
+权限事实（2026-12-10 网页核实）：组织成员 GRAGEKUN / QuKF(Li0Fong1) / wentao-2333 / Tao-2333；Tao-2333 为 Owner（组长），其余为 Member。因此 06/08 的组长提交、07 的他人评审都不能由本人账号代做。
 
 ## 一、开始前的状态与本次补做内容
 
@@ -36,12 +46,20 @@ practice-reports/
 │   ├── A2-stderr.txt / B-stderr.txt   两次会话真实 stderr 日志
 │   ├── build-log.txt                  重新构建日志
 │   └── screenshots/                   12 张真实截图
-└── practice-05/
-    ├── practive-05.md                 源码泛读报告（文件名按作业原文）
-    ├── figure1-sequence.mmd            单轮工具调用时序图（可编辑）
-    ├── figure2-session-branches.mmd    会话恢复/新建对照图（可编辑）
-    ├── A-stderr.txt / B-stderr.txt     真实 stderr 日志
-    └── screenshots/                   5 张真实截图
+├── practice-05/
+│   ├── practive-05.md                 源码泛读报告（文件名按作业原文）
+│   ├── figure1-sequence.mmd            单轮工具调用时序图（可编辑）
+│   ├── figure2-session-branches.mmd    会话恢复/新建对照图（可编辑）
+│   ├── A-stderr.txt / B-stderr.txt     真实 stderr 日志
+│   └── screenshots/                   5 张真实截图
+├── practice-06/
+│   ├── practice-06.md                 需求设计个人准备稿（含给组长的 Issue 正文）
+│   └── evidence/
+│       ├── baseline-info.txt          基线提交号/分支/版本/采集时间
+│       ├── baseline-no-context.txt    原版无文件上下文时的真实回答
+│       └── baseline-with-file.txt     原版带 @ 引用时的真实回答
+└── practice-08/
+    └── practice-08.md                 验收材料模板（小组版结果留待填）
 ```
 
 ## 三、真实性自检

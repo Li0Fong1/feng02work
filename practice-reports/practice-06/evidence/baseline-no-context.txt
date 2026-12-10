@@ -1,0 +1,12 @@
+那条完整命令如下（写在 handoff.txt 中）：
+
+```
+npm run demo -- --profile river-35089c
+```
+
+文件原文：
+
+```
+待办：补充 README 的启动说明
+启动命令：npm run demo -- --profile river-35089c
+```
