@@ -1,0 +1,25 @@
+=== branch: feat/guard-path-rules ===
+commit: 31b1090af4ba3c9e3c2499ff64b7ee03d6ddb247
+captured: 2026-12-10 15:52:31 +0800
+
+=== TDD red (before implementation) ===
+Test Files 1 failed (1); Tests 4 failed | 2 passed (6)
+
+=== green (after implementation) ===
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.9 [39m[90mD:/师大本科WORK/github/pi-hunnu-2026[39m
+
+ [32m✓[39m packages/coding-agent/test/guard-path-rules.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m packages/coding-agent/test/guard-controller.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m14 passed[39m[22m[90m (14)[39m
+[2m   Start at [22m 15:52:35
+[2m   Duration [22m 769ms[2m (transform 168ms, setup 0ms, import 267ms, tests 23ms, environment 0ms)[22m
+
+
+=== baseline check:ts-imports on clean origin/main ===
+FAILED: ERR_MODULE_NOT_FOUND typescript/unstable/ast (Node v22.23.4) -- same failure on clean main, not caused by this change
+
+=== baseline build / build:offline ===
+FAILED: pre-existing TS errors in theme.ts/tui-renderer.ts/chord package -- same failure on clean main, not caused by this change
