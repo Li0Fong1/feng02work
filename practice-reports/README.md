@@ -1,14 +1,14 @@
 # 实践课 1–8 交付汇总与自检
 
 姓名：瞿凯峰　学号：202430194023　姓名拼音：QuKaifeng
-整理日期：2026-11-26；补充 2026-12-10（实践 06/08 个人准备稿）
+整理日期：2026-11-26；补充 2026-12-10（实践 06/08 个人准备稿）；2026-12-14（实践 07 完成并提交个人 Issue）
 
-## 零、实践 06/07/08 状态（2026-12-10 补记）
+## 零、实践 06/07/08 状态（2026-12-14 更新）
 
 | 实践 | 状态 | 说明 |
 |---|---|---|
-| 06 需求设计 | 个人准备稿已完成 | `practice-06/practice-06.md` + `evidence/` 三条真实基线证据。**小组需求 Issue 须由组长 Tao-2333 建立**，本仓库只备材料，未代组长提交 |
-| 07 协作开发 | 待小组分工后做 | 组织 Projects 为空、小组仓库 Issues 为 0，需组长建看板与任务 Issue；本人负责的功能方向未定，暂不动手 |
+| 06 需求设计 | 已完成 | 需求 Issue #1 由组长 GRAGEKUN 建立（任务拆成 #2–#5），随各项合并已关闭；`practice-06/practice-06.md` 个人准备稿与基线证据保留 |
+| 07 协作开发 | 已完成并提交 | 本人负责任务 [#3](https://github.com/hunnuOpenSourceSoftware2026Group001/pi-hunnu-2026/issues/3)（敏感文件路径识别与白名单规则），PR #7（`feat/guard-path-rules`，`31b1090`）2026-12-12 经组长实测复核后合并（merge commit `8318e18`）；另完成 PR #6 交叉评审（Comment）。课程仓库个人 Issue：[#646](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/646)。记录见 `practice-07/my-task-path-rules.md` 与 `pr6-review-record.md` |
 | 08 集成验收 | 材料模板已完成 | `practice-08/practice-08.md`，基线版本与三条用例的原版证据已填，小组版结果和组长提交字段留「待填」 |
 
 权限事实（2026-12-10 网页核实）：组织成员 GRAGEKUN / QuKF(Li0Fong1) / wentao-2333 / Tao-2333；Tao-2333 为 Owner（组长），其余为 Member。因此 06/08 的组长提交、07 的他人评审都不能由本人账号代做。
@@ -58,6 +58,14 @@ practice-reports/
 │       ├── baseline-info.txt          基线提交号/分支/版本/采集时间
 │       ├── baseline-no-context.txt    原版无文件上下文时的真实回答
 │       └── baseline-with-file.txt     原版带 @ 引用时的真实回答
+├── practice-07/
+│   ├── my-task-path-rules.md          组员2路径规则任务记录（PR #7，已合并）
+│   ├── pr6-review-draft.md            PR #6 交叉评审意见全文
+│   ├── pr6-review-record.md           PR #6 交叉评审记录（Comment，非 Approve）
+│   └── evidence/
+│       ├── pr-path-rules-tests.txt    guard 路径规则 TDD 红灯/绿灯测试输出
+│       ├── pr6-vitest-output.txt      PR #6 实测 8 项测试输出
+│       └── pr6-review-*.png           评审发布前后页面截图
 └── practice-08/
     └── practice-08.md                 验收材料模板（小组版结果留待填）
 ```
